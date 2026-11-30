@@ -59,7 +59,7 @@ The solution aims to:
 
 ### Medallion Architecture
 
-[!Achitecture](Images/Architecture.png)
+![Achitecture](Images/Architecture.png)
 
 ### Technology Stack
 
@@ -152,7 +152,7 @@ Key fields:
 
 ## Dataset Relationships
 
-(Images/dataset_relationship)
+![Dataset_relationships](Images/dataset_relationship)
 
 Relationships:
 
@@ -491,32 +491,5 @@ After implementation, the organization gains:
 
 ---
 
-## Final Workflow
-
-```text
-Machines CSV
-Production CSV
-Quality CSV
-Downtime CSV
-        │
-        ▼
-    Bronze Layer
-        │
-        ▼
-    Silver Layer
-(Valid + Rejected)
-        │
-        ▼
-     Gold Layer
-        │
-        ▼
- Lakeflow SDP
-        │
-        ▼
-Databricks Workflow
-        │
-        ▼
-  AI/BI Dashboard
-```
 
 **This project demonstrates an end-to-end modern Data Engineering solution for Manufacturing Analytics using the Databricks Lakehouse Platform.**
