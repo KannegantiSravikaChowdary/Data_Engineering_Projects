@@ -341,6 +341,7 @@ The entire solution is implemented within a single Lakeflow Spark Declarative Pi
 
 Lakeflow automatically resolves execution order based on table dependencies.
 
+![Pipeline](Images/Pipeline.png)
 ---
 
 # Databricks Workflow
