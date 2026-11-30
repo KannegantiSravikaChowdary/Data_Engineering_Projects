@@ -152,7 +152,7 @@ Key fields:
 
 ## Dataset Relationships
 
-![Dataset_relationships](Images/dataset_relationship)
+![Dataset_relationships](Images/dataset_relationship.png)
 
 Relationships:
 
@@ -384,6 +384,7 @@ manufacturing_analytics_workflow
 - Product-wise Production
 - Category-wise Production
 
+![Dashboard1](Dashboards/Dashboard1)
 ---
 
 ## Page 2: Machine Performance
@@ -402,6 +403,7 @@ manufacturing_analytics_workflow
 - Production Line Performance
 - Machine Downtime
 
+![Dashboard2](Dashboards/Dashboard2)
 ---
 
 ## Page 3: Quality & Downtime
@@ -420,6 +422,7 @@ manufacturing_analytics_workflow
 - Downtime by Reason
 - Machine-wise Downtime
 
+![Dashboard3](Dashboards/Dashboard3)
 ---
 
 # Business Questions Answered
