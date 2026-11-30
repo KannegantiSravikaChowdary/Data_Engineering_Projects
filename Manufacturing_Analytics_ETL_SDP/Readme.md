@@ -152,7 +152,7 @@ Key fields:
 
 ## Dataset Relationships
 
-![Dataset Relationships](Images/Dataset_relationship.png)
+![Dataset Relationships](Images/Dataset_relationships.png)
 
 Relationships:
 
