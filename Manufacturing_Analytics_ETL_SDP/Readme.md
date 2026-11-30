@@ -59,27 +59,7 @@ The solution aims to:
 
 ### Medallion Architecture
 
-```text
-CSV Files
-    │
-    ▼
- Bronze Layer
- (Raw Data)
-    │
-    ▼
- Silver Layer
- (Validated Data)
-    │
-    ▼
- Gold Layer
- (Business Analytics)
-    │
-    ▼
- Databricks Workflow
-    │
-    ▼
- AI/BI Dashboard
-```
+[!Achitecture](Images/Architecture.png)
 
 ### Technology Stack
 
@@ -172,20 +152,7 @@ Key fields:
 
 ## Dataset Relationships
 
-```text
-Machines
-   │
-   └── machine_id
-          │
-          ▼
-Production
-   │
-   └── production_id
-          │
-     ┌────┴────┐
-     ▼         ▼
-Quality     Downtime
-```
+(Images/dataset_relationship)
 
 Relationships:
 
