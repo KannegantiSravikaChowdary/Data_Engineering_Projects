@@ -87,7 +87,7 @@ The Bronze layer preserves source data exactly as received.
 - bronze_usage
 - bronze_tickets
 
----
+![Bronze](Images/Bronze_ingestion_flow.png)
 
 ## Silver Layer
 
@@ -156,7 +156,7 @@ For every source:
 - Invalid Resolution Hours
 - Duplicate Ticket IDs
 
----
+![silver](Images/silver_flow.png)
 
 ## Gold Layer
 
@@ -191,7 +191,7 @@ The Gold layer creates analytical datasets for reporting.
 - Ticket Band Analysis
 - Network Band Analysis
 
----
+![Gold](Images/Gold_flow.png)
 
 ## Business Insights Generated
 
@@ -216,7 +216,7 @@ Using Databricks Workflows:
 3. Generate Gold Analytics Tables
 4. Refresh Dashboard
 
----
+![Workflow](Images/workflow.png)
 
 ## Dashboard Features
 
@@ -267,6 +267,4 @@ Using Databricks Workflows:
 
 
 
-GitHub: https://github.com/your-github-profile
 
-LinkedIn: https://linkedin.com/in/your-linkedin-profile
