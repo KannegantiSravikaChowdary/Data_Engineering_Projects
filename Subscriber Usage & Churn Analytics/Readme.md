@@ -48,35 +48,9 @@ This project builds a reliable analytics platform to solve these challenges.
 
 ## Architecture
 
-```text
-CSV Files
-    │
-    ▼
-Bronze Layer
-(Raw Ingestion)
-    │
-    ▼
-Silver Layer
-(Data Cleansing & Validation)
-    │
-    ├── Valid Records
-    └── Rejected Records
-    │
-    ▼
-Gold Layer
-(Business Analytics)
-    │
-    ▼
-Lakeflow SDP Pipeline
-    │
-    ▼
-Databricks Workflows
-    │
-    ▼
-AI/BI Dashboard
-```
+![Architecture](Images/Architecture.png)
 
----
+
 
 ## Source Datasets
 
